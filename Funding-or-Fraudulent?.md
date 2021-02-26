@@ -2,7 +2,7 @@ Welcome to the conflictculturesportVR wiki!
 
 [base link](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Taking-a-knee)
 [intro link](https://github.com/dotsandspaces/conflictculturesportVR/wiki)
-#### Introduction
+### Introduction
 Sports stadiums can be considered a
 ____________________
 ### Sport and Culture
