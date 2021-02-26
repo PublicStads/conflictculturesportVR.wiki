@@ -1,10 +1,12 @@
 Welcome to the conflictculturesportVR wiki!
 
+[base link] (https://github.com/dotsandspaces/conflictculturesportVR/wiki/Taking-a-knee)
+[intro link] (https://github.com/dotsandspaces/conflictculturesportVR/wiki)
 ####
-[Introduction](https://github.com/dotsandspaces/conflictculturesportVR/wiki)
+Introduction
 ____________________
 ### Sport and Culture
-#### [Project Example - Taking a knee] (https://github.com/dotsandspaces/conflictculturesportVR/wiki/Taking-a-knee)
+#### Funding of Fraudulent?
 
 
 ***
