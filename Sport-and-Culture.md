@@ -1,1 +1,1 @@
-N/A
+Watching sports is one of America's favorite pastimes, whether it be on television or
